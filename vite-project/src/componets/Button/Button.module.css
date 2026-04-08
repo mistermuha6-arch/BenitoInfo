@@ -1,0 +1,27 @@
+.button{
+   background: hsl(0, 0%, 43%);
+   padding: 15px 20px;
+   color :#000000;
+   border:none;
+   font-family: inherit;
+   cursor: pointer;
+   margin-right: 20px;
+   margin-bottom: 20px;
+}
+
+.button:hover{
+   opacity: 0.9;
+}
+
+.button:disabled{
+   cursor: not-allowed;
+   color: #bdbdbd;
+   background: #cbcbcb;
+}
+
+.button:active{
+    background: #0f0099;
+    color: #ffffff;
+}
+
+
